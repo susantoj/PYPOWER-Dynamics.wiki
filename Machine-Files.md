@@ -34,4 +34,10 @@ The parameter definitions are as follows:
 * **Tq0p**: is the q-axis subtransient open loop time constant (s)
 * **H**: is the machine inertia
 
-Hashes (#) are comments.
+Hashes (#) are comments, but the parser only recognises comments if the hash is at the start of the line, i.e.
+
+    # This is a valid comment
+
+But in-line commenting does not work, i.e.
+
+    Ra = 0.1   # This comment will not work
