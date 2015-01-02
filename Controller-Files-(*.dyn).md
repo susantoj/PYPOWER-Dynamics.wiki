@@ -55,7 +55,7 @@ For example, consider the controller definition code below:
     N5 = LAG(N4,100,0.1)
     Vfd = OUTPUT(N5,GEN1)
 
-This code represents a simple AVR with a voltage input "Vt" from GEN1, a summing junction that takes a voltage reference and subtracts the voltage input, a lead-lag block and a lag block. The output is to interfaced be interfaced to the signal "Vfd" on GEN1. 
+This code represents a simple AVR with a voltage input "Vt" from GEN1, a summing junction that takes a voltage reference and subtracts the voltage input (N3), a lead-lag block (N4) and finally a lag block (N5). The output is to interfaced be interfaced to the signal "Vfd" on GEN1. 
 
 ## Initialisation Section
 
