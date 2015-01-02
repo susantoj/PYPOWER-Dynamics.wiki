@@ -1,5 +1,3 @@
-# Machine Files
-
 Machine files (*.mach by default) define a synchronous machine and its parameters, for example:
 
     # Test machine parameters
