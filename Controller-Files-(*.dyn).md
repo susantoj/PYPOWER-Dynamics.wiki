@@ -1,7 +1,7 @@
 Controller files (*.dyn by default) are text files that are used to define a dynamic model for a controller, e.g. AVR, governor, etc. A controller file has three main parts:
 
 1. A header that has the unique ID of the controller
-2. A model definition with the dynamic equations of the controller
+2. A controller definition with the dynamic equations of the controller model
 3. A definition of the initial conditions for the model
 
 An example of a controller file is as follows:
