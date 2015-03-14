@@ -1,9 +1,6 @@
 ## PYPOWER-Dynamics
 
-PYPOWER-Dynamics is a Python-based transient stability simulation program. It is essentially an extension of [PYPOWER](https://github.com/rwl/PYPOWER) for time-domain simulations. 
-
-<TBA - more introductory remarks>
-THIS WIKI IS UNDER CONSTRUCTION!!!
+PYPOWER-Dynamics is an open source transient stability simulation program made in Python. It is built on [PYPOWER](https://github.com/rwl/PYPOWER) and extends it for time-domain simulations.
 
 ---
 
